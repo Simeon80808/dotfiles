@@ -1,0 +1,47 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+command_timeout = 2000
+add_newline = false
+format = """
+[](fg:#111C2E)\
+$os\
+[](fg:#111C2E bg:#1A3252)\
+$username\
+$hostname\
+[](fg:#1A3252 bg:#1793D1)\
+$time\
+[](fg:#1793D1 bg:#7DD3FC)\
+$directory\
+[](fg:#7DD3FC)\
+ $character"""
+[os]
+disabled = false
+format = "[ $symbol ](fg:#7DD3FC bg:#111C2E bold)"
+[os.symbols]
+Arch = "󰣇"
+CachyOS = "󰣇"
+EndeavourOS = ""
+Linux = "󰣇"
+[username]
+disabled = false
+show_always = true
+format = "[ $user](fg:#FFFFFF bg:#1A3252 bold)"
+[hostname]
+disabled = false
+ssh_only = false
+format = "[@$hostname ](fg:#FFFFFF bg:#1A3252 bold)"
+[time]
+disabled = false
+time_format = "%R"
+format = "[  $time ](fg:#FFFFFF bg:#1793D1 bold)"
+[directory]
+format = "[ $path ](fg:#111C2E bg:#7DD3FC bold)"
+truncation_length = 3
+truncation_symbol = "…/"
+[directory.substitutions]
+"Documents" = "󰈙 "
+"Downloads" = "󰇚 "
+"Music" = "󰝚 "
+"Pictures" = "󰈟 "
+[character]
+success_symbol = "[❯](bold #1793D1)"
+error_symbol = "[❯](bold #7DD3FC)"

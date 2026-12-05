@@ -1,0 +1,102 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "auto",
+    "source": "arch",
+    "color": {
+      "1": "38;2;125;211;252",
+      "2": "38;2;125;211;252"
+    },
+    "padding": {
+      "top": 1,
+      "left": 2,
+      "right": 4
+    }
+  },
+  "display": {
+    "separator": " : ",
+    "color": {
+      "keys": "38;2;125;211;252",
+      "title": "38;2;23;147;209"
+    }
+  },
+  "modules": [
+    {
+      "type": "title",
+      "color": {
+        "user": "38;2;125;211;252",
+        "at": "38;2;23;147;209",
+        "host": "38;2;125;211;252"
+      }
+    },
+    {
+      "type": "separator"
+    },
+    {
+      "type": "cpu",
+      "key": "\u251c CPU"
+    },
+    {
+      "type": "gpu",
+      "key": "\u251c GPU"
+    },
+    {
+      "type": "memory",
+      "key": "\u251c Memory"
+    },
+    {
+      "type": "disk",
+      "key": "\u2514 Disk"
+    },
+    {
+      "type": "break"
+    },
+    {
+      "type": "os",
+      "key": "\u251c OS"
+    },
+    {
+      "type": "kernel",
+      "key": "\u251c Kernel"
+    },
+    {
+      "type": "packages",
+      "key": "\u251c Packages"
+    },
+    {
+      "type": "shell",
+      "key": "\u251c Shell"
+    },
+    {
+      "type": "wm",
+      "key": "\u251c WM"
+    },
+    {
+      "type": "terminal",
+      "key": "\u2514 Terminal"
+    },
+    {
+      "type": "break"
+    },
+    {
+      "type": "font",
+      "key": "\u251c Font"
+    },
+    {
+      "type": "theme",
+      "key": "\u251c Theme"
+    },
+    {
+      "type": "locale",
+      "key": "\u251c Locale"
+    },
+    {
+      "type": "display",
+      "key": "\u251c Display"
+    },
+    {
+      "type": "uptime",
+      "key": "\u2514 Uptime"
+    }
+  ]
+}
