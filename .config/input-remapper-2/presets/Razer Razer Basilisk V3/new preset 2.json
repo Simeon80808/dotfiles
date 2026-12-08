@@ -1,0 +1,26 @@
+[
+    {
+        "input_combination": [
+            {
+                "type": 1,
+                "code": 276,
+                "origin_hash": "9064810ff5510402e44e7f3fc7bbd390"
+            }
+        ],
+        "target_uinput": "keyboard",
+        "output_symbol": "KEY_MINUS",
+        "mapping_type": "key_macro"
+    },
+    {
+        "input_combination": [
+            {
+                "type": 1,
+                "code": 275,
+                "origin_hash": "9064810ff5510402e44e7f3fc7bbd390"
+            }
+        ],
+        "target_uinput": "keyboard",
+        "output_symbol": "KEY_EQUAL",
+        "mapping_type": "key_macro"
+    }
+]

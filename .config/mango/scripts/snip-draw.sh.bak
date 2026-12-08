@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+g=$(slurp -d) && [ -n "$g" ] && grim -g "$g" - | satty --filename - --copy-command wl-copy --output-filename "$HOME/Pictures/Screenshots/screenshot-%Y%m%d-%H%M%S.png"
